@@ -19,3 +19,6 @@ I'm participating in Hacktoberfest 2026 and learning GitHub through the Introduc
 - [ ] GitHub Codespaces
 
 Let's build something great together! 🚀
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
